@@ -1,0 +1,42 @@
+/* Base Background and Core Styles */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0B0B0B;
+    scroll-behavior: smooth;
+}
+
+/* Luxury Serif Typography */
+.font-serif-luxury {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Premium Color Utilities */
+.text-gold { color: #D4AF37; }
+.bg-gold { background-color: #D4AF37; }
+.border-gold { border-color: #D4AF37; }
+
+/* Luxury Radial Hero Background */
+.bg-radial-luxury {
+    background: radial-gradient(circle at center, #1A1A1A 0%, #0B0B0B 100%);
+}
+
+/* Elite Glassmorphism Cards */
+.glass-card {
+    background: linear-gradient(180deg, rgba(26, 26, 26, 0.8) 0%, rgba(18, 18, 18, 0.8) 100%);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+/* Minimalist Card Subtle Glow Animation */
+.product-card-glow:hover {
+    border-color: rgba(212, 175, 55, 0.35);
+    box-shadow: 0 10px 30px -15px rgba(212, 175, 55, 0.1);
+}
+
+/* Mobile Smooth Link Transitions */
+.mobile-link {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+.mobile-link:hover {
+    transform: translateX(8px);
+}
